@@ -12,8 +12,8 @@ int main(){
         while(getline(input, line)){
             lines.push_back(line);
         }
+        input.close();   
     }
-    input.close();
     int rows = lines.size();
     int columns = lines[0].size();
     int counter = 0;
